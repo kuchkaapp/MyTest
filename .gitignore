@@ -1,8 +1,6 @@
-Library/
-Temp/
-Obj/
-Build/
-Logs/
-UserSettings/
-*.csproj
-*.sln
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+.DS_Store
